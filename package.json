@@ -1,0 +1,26 @@
+{
+    "name": "tca-chat-bot",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "n8n:status": "node scripts/status.mjs",
+        "n8n:list": "n8nac list",
+        "n8n:pull": "n8nac pull",
+        "n8n:push": "n8nac push",
+        "n8n:verify": "n8nac verify"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "devDependencies": {
+        "n8nac": "2.7.0"
+    },
+    "overrides": {
+        "minimatch": "11.0.8",
+        "uuid": "11.1.1",
+        "@hono/node-server": "2.1.6",
+        "zod": "4.6.6"
+    }
+}

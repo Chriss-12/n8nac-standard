@@ -1,0 +1,60 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Docker: Start n8n",
+            "type": "shell",
+            "command": "docker compose up -d",
+            "problemMatcher": []
+        },
+        {
+            "label": "Docker: Stop n8n",
+            "type": "shell",
+            "command": "docker compose stop",
+            "problemMatcher": []
+        },
+        {
+            "label": "Docker: View logs",
+            "type": "shell",
+            "command": "docker compose logs -f n8n",
+            "problemMatcher": []
+        },
+        {
+            "label": "n8n: Check workflow changes",
+            "type": "shell",
+            "command": "npm run n8n:status",
+            "problemMatcher": []
+        },
+        {
+            "label": "n8n: Pull workflow",
+            "type": "shell",
+            "command": "npm run n8n:pull -- ${input:workflowId}",
+            "problemMatcher": []
+        },
+        {
+            "label": "n8n: Push workflow",
+            "type": "shell",
+            "command": "npm run n8n:push -- \"${input:workflowPath}\" --draft",
+            "problemMatcher": []
+        },
+        {
+            "label": "Security: Audit dependencies",
+            "type": "shell",
+            "command": "npm audit",
+            "problemMatcher": []
+        }
+    ],
+    "inputs": [
+        {
+            "id": "workflowId",
+            "type": "promptString",
+            "description": "Enter the n8n workflow ID"
+        },
+        {
+            "id": "workflowPath",
+            "type": "promptString",
+            "description": "Enter the workflow file path",
+            "default": "workflows/"
+        }
+    ]
+}

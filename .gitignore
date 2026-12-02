@@ -1,0 +1,56 @@
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# n8n-as-code local state and events
+.n8n-state.json
+.n8n-sync-events.jsonl
+
+# Credentials and secrets
+credentials/
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# n8n local data
+n8n_data/
+n8n-data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Backups
+backups/
+*.bak
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Temporary files
+tmp/
+temp/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE local settings
+.idea/
+.vscode/*
+
+# Shared VS Code configuration
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
